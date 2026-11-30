@@ -1,6 +1,6 @@
 # Louan Bardou
 
-Network modeling and machine learning for complex systems, from brain stimulation to road traffic.
+Network modeling and machine learning for complex dynamical systems.
 Visiting researcher at UCSF and at the Institut du Cerveau – Paris Brain Institute. MSc Data Science & AI, École Polytechnique (X-HEC).
 
 ### Projects
