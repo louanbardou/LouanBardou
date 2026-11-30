@@ -6,7 +6,7 @@ Visiting researcher at UCSF and at the Institut du Cerveau – Paris Brain Insti
 ### Projects
 
 **Traffic modeling**
-- [who-influences-whom](https://github.com/louanbardou/who-influences-whom): which neighboring cars help predict how a driver accelerates
+- [car-following-nearby-vehicles](https://github.com/louanbardou/car-following-nearby-vehicles): which neighboring cars help predict how a driver accelerates
 
 **Brain stimulation and neuroimaging**
 - [icm-dbs-tractography](https://github.com/louanbardou/icm-dbs-tractography): tractography and connectivity of the stimulated volume in DBS
