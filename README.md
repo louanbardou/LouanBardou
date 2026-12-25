@@ -1,17 +1,15 @@
 # Louan Bardou
 
-**I build things end to end, and I ship them:** firmware, phone apps, servers, agents and research code.
-
 MSc Data Science & AI, École Polytechnique (X-HEC). Visiting researcher at UCSF and at the Institut du Cerveau – Paris Brain Institute, working on network modeling and machine learning for complex dynamical systems.
 
-## Built recently
+## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### [Loubard Agent](https://github.com/louanbardou/loubard-agent)
-My own AI agent on my own server, driven from my iPhone: sandboxed tools, approval-gated root, Claude or an open model on a rented GPU.
+Ask from the phone, it works on the server: sandboxed tools, approval before any host command, Claude or a 27B open model on a rented GPU (about 58 tokens/s on an A40). A broken self-update rolls back in about 40 s.
 
 `Node.js` `Docker` `llama.cpp` `Swift`
 
@@ -21,7 +19,7 @@ My own AI agent on my own server, driven from my iPhone: sandboxed tools, approv
 <td width="50%" valign="top">
 
 ### [Mnemo](https://github.com/louanbardou/mnemo-bracelet)
-A voice-journal bracelet you can build yourself: my own firmware, an iPhone app and a self-hosted server that turns speech into a searchable journal.
+Talk, and a few minutes later it is written on your phone, sorted by day. The firmware skips silence, compresses with Opus, sends over encrypted Bluetooth and keeps the audio when the phone is out of range.
 
 `nRF52840` `Opus` `SwiftUI` `Python`
 
@@ -32,6 +30,7 @@ A voice-journal bracelet you can build yourself: my own firmware, an iPhone app 
 </table>
 
 **Also**
+- [forest](https://github.com/louanbardou/forest): forest cover classification, 1st of 28 teams on Kaggle
 - [timetrack](https://github.com/louanbardou/timetrack): local time tracker for macOS, on-device OCR and a small local model
 - [business-france](https://github.com/louanbardou/business-france) · [business-espagne](https://github.com/louanbardou/business-espagne): businesses for sale gathered from several marketplaces, with map and filters
 - [phosphene-vision-lab](https://github.com/louanbardou/phosphene-vision-lab): what someone with a visual prosthesis might see
@@ -49,12 +48,6 @@ A voice-journal bracelet you can build yourself: my own firmware, an iPhone app 
 **Medical imaging**
 - [ens-ct-segmentation](https://github.com/louanbardou/ens-ct-segmentation): multi-organ CT segmentation
 - [leukoaraiosis-detection](https://github.com/louanbardou/leukoaraiosis-detection): white matter lesion detection
-
-## How I move things forward
-
-- **Start from a need I have**, and use what I build.
-- **Put it on real hardware early**: a rented GPU, a microcontroller, my own server, my phone.
-- **Publish how it works**, including what is not finished or not tested.
 
 ## Elsewhere
 
