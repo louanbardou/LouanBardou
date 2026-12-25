@@ -15,7 +15,7 @@ Visiting researcher at UCSF and at the Institut du Cerveau – Paris Brain Insti
 ## Other projects
 
 - [loubard-agent](https://github.com/louanbardou/loubard-agent): a self-hosted agent on my server
-- [mnemo-bracelet](https://github.com/louanbardou/mnemo-bracelet): a voice-journal bracelet
+- [wha](https://github.com/louanbardou/wha): a voice-journal bracelet
 - [timetrack](https://github.com/louanbardou/timetrack): a local time tracker for macOS
 
 [louanbardou.com](https://louanbardou.com) · [LinkedIn](https://www.linkedin.com/in/louanbardou) · [The X Axis podcast](https://open.spotify.com/show/4Hvc5cWTOL7R6gmA2ffsLZ)
