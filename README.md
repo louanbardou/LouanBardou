@@ -1,7 +1,7 @@
 # Louan Bardou
 
 MSc Data Science & AI, École Polytechnique (X-HEC).
-Visiting researcher at UCSF and at the Institut du Cerveau – Paris Brain Institute.
+Visiting researcher at UCSF and at the Institut du Cerveau Paris Brain Institute.
 
 ## Research
 
